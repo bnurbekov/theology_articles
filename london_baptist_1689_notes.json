@@ -1,7 +1,7 @@
 {
   "document": "london_baptist_1689.md",
   "source": "https://raw.githubusercontent.com/bnurbekov/theology_articles/main/london_baptist_1689.md",
-  "generated": "2026-11-22T03:26:19.436Z",
+  "generated": "2026-11-27T09:42:43.980Z",
   "schema": "lbc-annotations/1",
   "annotations": [
     {
@@ -297,7 +297,7 @@
       },
       "proposed_edit": {
         "from": "the Law written in their hearts",
-        "to": "the Law of universal obedience"
+        "to": "the Commandments of God"
       },
       "note": "The law of God was not written on the heart of Adam and Eve because the new covenant has not yet been given: “For this is the covenant that I will make with the house of Israel after those days, declares the LORD: I will put my law within them, and I will write it on their hearts. And I will be their God, and they shall be my people.” (Jeremiah 31:33)",
       "tag": "doctrine",
@@ -397,13 +397,13 @@
       "paragraph": 1,
       "ref": "london_baptist_1689.md#ch19-p1",
       "target": {
-        "exact": ", written in his Heart",
-        "prefix": "m a Law of universal obedience",
-        "suffix": ", and a particular precept of ",
-        "hash": "5537d9ad"
+        "exact": "God gave to Adam a Law of universal obedience, written in his Heart, and a particular precept of not eating the Fruit of the tree of knowledge of good and evil; by which he bound him, and all his posterity to personal entire exact and perpetual obedience; promised life upon the fulfilling, and threatned death upon the breach of it; and indued him with power and ability to keep it.",
+        "prefix": "",
+        "suffix": "",
+        "hash": "b6468ee"
       },
       "proposed_edit": {
-        "from": ", written in his Heart",
+        "from": "God gave to Adam a Law of universal obedience, written in his Heart, and a particular precept of not eating the Fruit of the tree of knowledge of good and evil; by which he bound him, and all his posterity to personal entire exact and perpetual obedience; promised life upon the fulfilling, and threatned death upon the breach of it; and indued him with power and ability to keep it.",
         "to": ""
       },
       "note": "The law of God was not written on the heart of Adam and Eve because the new covenant has not yet been given: “For this is the covenant that I will make with the house of Israel after those days, declares the LORD: I will put my law within them, and I will write it on their hearts. And I will be their God, and they shall be my people.” (Jeremiah 31:33)",
@@ -419,13 +419,13 @@
       "paragraph": 2,
       "ref": "london_baptist_1689.md#ch19-p2",
       "target": {
-        "exact": "that was first written in the heart of man, ",
+        "exact": "that was first written in the heart of man, continued to be a perfect rule of Righteousness after the fall; & ",
         "prefix": "The same Law ",
-        "suffix": "continued to be a perfect rule",
-        "hash": "16766f5f"
+        "suffix": "was delivered by God upon Moun",
+        "hash": "15c43bef"
       },
       "proposed_edit": {
-        "from": "that was first written in the heart of man, ",
+        "from": "that was first written in the heart of man, continued to be a perfect rule of Righteousness after the fall; & ",
         "to": ""
       },
       "note": "The law of God was not written on the heart of Adam and Eve because the new covenant has not yet been given: “For this is the covenant that I will make with the house of Israel after those days, declares the LORD: I will put my law within them, and I will write it on their hearts. And I will be their God, and they shall be my people.” (Jeremiah 31:33)",
@@ -981,28 +981,6 @@
       "created": "2026-11-21"
     },
     {
-      "id": "n0abnkia",
-      "kind": "edit",
-      "chapter": 19,
-      "paragraph": 2,
-      "ref": "london_baptist_1689.md#ch19-p2",
-      "target": {
-        "exact": "and the other six our duty to man.",
-        "prefix": "taining our duty towards God, ",
-        "suffix": "\n\n**3.** Besides this Law comm",
-        "hash": "c9622358"
-      },
-      "proposed_edit": {
-        "from": "and the other six our duty to man.",
-        "to": "and the other six our duty to man; save that the Sabbath therein commanded, being a shadow of things to come, is fulfilled in Christ, in whom we have rest."
-      },
-      "note": "Follows from the 22.7–8 deletion (ncdmlatp): the Sabbath is fulfilled in Christ. Cf. Colossians 2:16–17; Hebrews 4.",
-      "tag": "doctrine",
-      "decision": "pending",
-      "status": "ok",
-      "created": "2026-11-21"
-    },
-    {
       "id": "nvwj8tg2",
       "kind": "edit",
       "chapter": 22,
@@ -1131,7 +1109,7 @@
       "note": "We are supposed to preach all that the Lord Jesus Christ commanded us (including the command not to take the sword) to all nations (including governments) (Matthew 28:20). It is the will of God that, as a result of the preaching of the Gospel, the nations will beat their swords into plowshares and no longer learn war during the Messianic or church age (Isaiah 2:4). (We know that Isaiah 2:1-4 describes the Messianic age because of the parallels between Isaiah 2:4 and Isaiah 11:4-6, which describes the Messianic age.) At the same time, the book of Revelation teaches that the beast was given authority over every nation throughout the church age (Revelation 13:7). As a result, the vision from Isaiah 2, in which all nations will become peaceful, will be fully realized only in the new heaven and the new earth (Revelation 21:24-25). However, it is, and will be, partially realized in the church age. In the New Testament God uses the sword of the Spirit (the preaching of the Gospel; Ephesians 6:17; Hebrews 4:12; cf. 2 Corinthians 10:4) to restrain and judge evil. It is a more excellent way of showing justice because God can at the same time show mercy to the sinner. All who are saved themselves preach the Gospel instead of dying also. Also, the Lord Jesus Christ rules by judging by the sword of the Spirit (the word of God that judges our thoughts and intentions). We rule with him as kings and to us He gave authority to judge by the sword of the Spirit (Revelation 20:4). Revelation 19:15 makes the link between the Lord Jesus Christ ruling and judging by the sword of the Spirit: “From his mouth comes a sharp sword with which to strike down the nations, and he will rule them with a rod of iron.” Also, the sword of the Spirit kills the sinful nature (Hebrews 4:12; Romans 8:13; Colossians 3:5). Also, Christ conducts the conquest of the kingdoms of the world by it (Isaiah 11:14; Psalm 2:9; Isaiah 11:4-6). The increase of Christ's government and peace has no end, and he orders and establishes his kingdom with judgment and justice (Isaiah 9:7). This edit inserts a new paragraph 24.3 and renumbers the old 24.3 as 24.4.",
       "tag": "doctrine",
       "decision": "pending",
-      "status": "ok",
+      "status": "needs-review",
       "created": "2026-11-21"
     },
     {
@@ -1199,6 +1177,182 @@
       "decision": "pending",
       "status": "ok",
       "created": "2026-11-23"
+    },
+    {
+      "id": "nj38t2zg",
+      "kind": "edit",
+      "chapter": 19,
+      "paragraph": 2,
+      "ref": "london_baptist_1689.md#ch19-p2",
+      "target": {
+        "exact": "same",
+        "prefix": "The ",
+        "suffix": " Law that was first written in",
+        "hash": "7c9dca2b"
+      },
+      "proposed_edit": {
+        "from": "same",
+        "to": "Mosaic"
+      },
+      "note": "The Law given on Mount Sinai is the Mosaic Law, given through Moses; grace and truth came through Jesus Christ (John 1:17). It was fulfilled as a unit by Christ (Matthew 5:17).",
+      "decision": "pending",
+      "status": "ok",
+      "created": "2026-11-27",
+      "tag": "doctrine"
+    },
+    {
+      "id": "n6qxc015",
+      "kind": "edit",
+      "chapter": 19,
+      "paragraph": 3,
+      "ref": "london_baptist_1689.md#ch19-p3",
+      "target": {
+        "exact": "Besides this Law commonly called moral, God was pleased to give to the people of Israel Ceremonial Laws, containing several typical ordinances, partly of worship, prefiguring Christ, his graces, actions, sufferings, and benefits; and partly holding forth divers instructions of moral duties, all which Ceremonial Laws being appointed only to the time of reformation, are by Jesus Christ the true Messiah and only Law-giver who was furnished with power from the Father, for that end, abrogated and taken away.",
+        "prefix": "",
+        "suffix": "",
+        "hash": "380496ac"
+      },
+      "proposed_edit": {
+        "from": "Besides this Law commonly called moral, God was pleased to give to the people of Israel Ceremonial Laws, containing several typical ordinances, partly of worship, prefiguring Christ, his graces, actions, sufferings, and benefits; and partly holding forth divers instructions of moral duties, all which Ceremonial Laws being appointed only to the time of reformation, are by Jesus Christ the true Messiah and only Law-giver who was furnished with power from the Father, for that end, abrogated and taken away.",
+        "to": ""
+      },
+      "note": "The threefold division of the Law (moral, ceremonial, judicial) is removed for now: it is not set down in the Scripture. The Law given through Moses was fulfilled as a unit by Christ (Matthew 5:17; Romans 10:4; Ephesians 2:15; Colossians 2:14-17; Hebrews 7:12; Hebrews 8:13), and every command is evaluated in 19.5.",
+      "decision": "pending",
+      "status": "ok",
+      "created": "2026-11-27",
+      "tag": "doctrine"
+    },
+    {
+      "id": "nbit8xz5",
+      "kind": "edit",
+      "chapter": 19,
+      "paragraph": 4,
+      "ref": "london_baptist_1689.md#ch19-p4",
+      "target": {
+        "exact": "To them also he gave sundry judicial Laws, which expired together with the state of that people, not obliging any now by vertue of that institution; their general equity onely, being of moral use.",
+        "prefix": "",
+        "suffix": "",
+        "hash": "254c1614"
+      },
+      "proposed_edit": {
+        "from": "To them also he gave sundry judicial Laws, which expired together with the state of that people, not obliging any now by vertue of that institution; their general equity onely, being of moral use.",
+        "to": ""
+      },
+      "note": "Removed together with 19.3: the threefold division is not set down in the Scripture. The abrogation of the judicial laws is now determined command by command in light of Christ's fulfillment (Hebrews 7:12; Ephesians 2:15), as stated in 19.5.",
+      "decision": "pending",
+      "status": "ok",
+      "created": "2026-11-27",
+      "tag": "doctrine"
+    },
+    {
+      "id": "npjrl7c5",
+      "kind": "edit",
+      "chapter": 19,
+      "paragraph": 5,
+      "ref": "london_baptist_1689.md#ch19-p5",
+      "target": {
+        "exact": "The moral Law doth for ever bind all, as well justified persons as others, to the obedience thereof, and that not only in regard of the matter contained in it, but also in respect of the authority of God the Creator; who gave it: Neither doth Christ in the Gospel any way dissolve, but much strengthen this obligation.",
+        "prefix": "",
+        "suffix": "",
+        "hash": "9dc5d29f"
+      },
+      "proposed_edit": {
+        "from": "The moral Law doth for ever bind all, as well justified persons as others, to the obedience thereof, and that not only in regard of the matter contained in it, but also in respect of the authority of God the Creator; who gave it: Neither doth Christ in the Gospel any way dissolve, but much strengthen this obligation.",
+        "to": "The Law given to the people of Israel was fulfilled as a whole by Christ; and every Commandment given by God under the former Covenants is to be considered in the light of its fulfilment in Christ, and of the teaching of the New Testament, that it may be known whether it be abrogated, or transformed, or do abide without change. Christians are under the Law of Christ, which includeth many of the Commandments of the former Covenants, some without change, and some with transformation; for all these shew what love towards God and towards our Neighbour looketh like, love being the fulfilling of the Law. Thus the command to be fruitful and multiply is transformed into the command to multiply spiritually by preaching the Gospel; the command to judge by the sword is transformed into the judgement by the Sword of the Spirit; and the command to keep the Sabbath is transformed into the rest which we have in Christ; this being the form which love towards God taketh under the Lord Jesus Christ. This Law of Christ doth bind all men, as well justified persons as others, in respect of the authority of the Lord Jesus Christ, to whom all authority is given."
+      },
+      "note": "The Law was fulfilled as a unit by Christ (Matthew 5:17; Romans 10:4). Every command given under the former covenants must be evaluated in light of its fulfillment in Christ and the teaching of the New Testament (Matthew 5:17-48; Acts 15; Romans 14; Colossians 2:16-17; Hebrews 7:12; Hebrews 8:13) to determine whether it is abrogated, transformed, or remains unchanged. Christians are under the Law of Christ (Galatians 6:2; 1 Corinthians 9:21). Commands carry over because they show how love looks like, love being the fulfilling of the Law (Matthew 22:37-40; Romans 13:8-10; Galatians 5:14; 1 John 5:3). Some are carried over with transformation, because that is how love towards God looks like under Christ: be fruitful and multiply (Genesis 1:28) becomes multiplying spiritually by preaching the Gospel (Matthew 28:19-20; Acts 6:7); judging by the sword becomes the judgement by the Sword of the Spirit (Ephesians 6:17; Hebrews 4:12; Revelation 19:15); the Sabbath becomes the rest we have in Christ (Hebrews 4:9-11; Colossians 2:16-17; Matthew 11:28). The Law of Christ binds unbelievers as well, for all authority is given to Christ (Matthew 28:18; Acts 17:30).",
+      "decision": "pending",
+      "status": "ok",
+      "created": "2026-11-27",
+      "tag": "doctrine"
+    },
+    {
+      "id": "n51nequ5",
+      "kind": "edit",
+      "chapter": 19,
+      "paragraph": 6,
+      "ref": "london_baptist_1689.md#ch19-p6",
+      "target": {
+        "exact": "not under the Law",
+        "prefix": "Although true Believers be ",
+        "suffix": ", as a Covenant of Works, to b",
+        "hash": "8285ddf9"
+      },
+      "proposed_edit": {
+        "from": "not under the Law",
+        "to": "not under the Law of Moses"
+      },
+      "note": "Believers are not under the Mosaic Law, which was fulfilled by Christ (Romans 6:14; Galatians 3:24-25; Romans 10:4).",
+      "decision": "pending",
+      "status": "ok",
+      "created": "2026-11-27",
+      "tag": "doctrine"
+    },
+    {
+      "id": "nva22xxz",
+      "kind": "edit",
+      "chapter": 19,
+      "paragraph": 6,
+      "ref": "london_baptist_1689.md#ch19-p6",
+      "target": {
+        "exact": "yet it is of great use",
+        "prefix": "ereby Justified or condemned; ",
+        "suffix": " to them as well as to others:",
+        "hash": "8e9732e5"
+      },
+      "proposed_edit": {
+        "from": "yet it is of great use",
+        "to": "yet the Law of Christ is of great use"
+      },
+      "note": "The rule of life for believers is the Law of Christ (Galatians 6:2; 1 Corinthians 9:21; John 13:34).",
+      "decision": "pending",
+      "status": "ok",
+      "created": "2026-11-27",
+      "tag": "doctrine"
+    },
+    {
+      "id": "ndwk0god",
+      "kind": "edit",
+      "chapter": 19,
+      "paragraph": 7,
+      "ref": "london_baptist_1689.md#ch19-p7",
+      "target": {
+        "exact": "uses of the Law",
+        "prefix": "Neither are the forementioned ",
+        "suffix": " contrary to the Grace of the ",
+        "hash": "5da3b97f"
+      },
+      "proposed_edit": {
+        "from": "uses of the Law",
+        "to": "uses of the Law of Christ"
+      },
+      "note": "",
+      "decision": "pending",
+      "status": "ok",
+      "created": "2026-11-27",
+      "tag": "doctrine"
+    },
+    {
+      "id": "n08b4h84",
+      "kind": "edit",
+      "chapter": 19,
+      "paragraph": 7,
+      "ref": "london_baptist_1689.md#ch19-p7",
+      "target": {
+        "exact": "revealed in the Law,",
+        "prefix": "rfully, which the will of God ",
+        "suffix": " requireth to be done.",
+        "hash": "465f8d95"
+      },
+      "proposed_edit": {
+        "from": "revealed in the Law,",
+        "to": "revealed in the Law of Christ,"
+      },
+      "note": "",
+      "decision": "pending",
+      "status": "ok",
+      "created": "2026-11-27",
+      "tag": "doctrine"
     }
   ]
 }
