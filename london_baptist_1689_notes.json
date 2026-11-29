@@ -419,59 +419,17 @@
       "paragraph": 2,
       "ref": "london_baptist_1689.md#ch19-p2",
       "target": {
-        "exact": "that was first written in the heart of man, continued to be a perfect rule of Righteousness after the fall; & ",
-        "prefix": "The same Law ",
-        "suffix": "was delivered by God upon Moun",
-        "hash": "15c43bef"
+        "exact": "The same Law that was first written in the heart of man, continued to be a perfect rule of Righteousness after the fall; & was delivered by God upon Mount Sinai, in Ten Commandments and written in two Tables; the four first containing our duty towards God, and the other six our duty to man.",
+        "prefix": "",
+        "suffix": "",
+        "hash": "9f8b9156"
       },
       "proposed_edit": {
-        "from": "that was first written in the heart of man, continued to be a perfect rule of Righteousness after the fall; & ",
+        "from": "The same Law that was first written in the heart of man, continued to be a perfect rule of Righteousness after the fall; & was delivered by God upon Mount Sinai, in Ten Commandments and written in two Tables; the four first containing our duty towards God, and the other six our duty to man.",
         "to": ""
       },
-      "note": "The law of God was not written on the heart of Adam and Eve because the new covenant has not yet been given: “For this is the covenant that I will make with the house of Israel after those days, declares the LORD: I will put my law within them, and I will write it on their hearts. And I will be their God, and they shall be my people.” (Jeremiah 31:33)",
+      "note": "Folded into 19.5: the Ten Commandments delivered at Sinai are now mentioned there as part of the Law, the five Books of Moses.",
       "tag": "doctrine",
-      "decision": "pending",
-      "status": "ok",
-      "created": "2026-11-21"
-    },
-    {
-      "id": "nw4nrbv2",
-      "kind": "edit",
-      "chapter": 19,
-      "paragraph": 6,
-      "ref": "london_baptist_1689.md#ch19-p6",
-      "target": {
-        "exact": ", as a Covenant of Works,",
-        "prefix": "Believers be not under the Law",
-        "suffix": " to be thereby Justified or co",
-        "hash": "cc2c50db"
-      },
-      "proposed_edit": {
-        "from": ", as a Covenant of Works,",
-        "to": ""
-      },
-      "note": "The Covenant of Works is not found in the Scripture.",
-      "decision": "pending",
-      "status": "ok",
-      "created": "2026-11-21"
-    },
-    {
-      "id": "n3mb25wk",
-      "kind": "edit",
-      "chapter": 19,
-      "paragraph": 6,
-      "ref": "london_baptist_1689.md#ch19-p6",
-      "target": {
-        "exact": " as a Covenant of Works",
-        "prefix": " not as due to them by the Law",
-        "suffix": "; so as mans doing Good and re",
-        "hash": "82641b83"
-      },
-      "proposed_edit": {
-        "from": " as a Covenant of Works",
-        "to": ""
-      },
-      "note": "",
       "decision": "pending",
       "status": "ok",
       "created": "2026-11-21"
@@ -1179,28 +1137,6 @@
       "created": "2026-11-23"
     },
     {
-      "id": "nj38t2zg",
-      "kind": "edit",
-      "chapter": 19,
-      "paragraph": 2,
-      "ref": "london_baptist_1689.md#ch19-p2",
-      "target": {
-        "exact": "same",
-        "prefix": "The ",
-        "suffix": " Law that was first written in",
-        "hash": "7c9dca2b"
-      },
-      "proposed_edit": {
-        "from": "same",
-        "to": "Mosaic"
-      },
-      "note": "The Law given on Mount Sinai is the Mosaic Law, given through Moses; grace and truth came through Jesus Christ (John 1:17). It was fulfilled as a unit by Christ (Matthew 5:17).",
-      "decision": "pending",
-      "status": "ok",
-      "created": "2026-11-27",
-      "tag": "doctrine"
-    },
-    {
       "id": "n6qxc015",
       "kind": "edit",
       "chapter": 19,
@@ -1258,53 +1194,9 @@
       },
       "proposed_edit": {
         "from": "The moral Law doth for ever bind all, as well justified persons as others, to the obedience thereof, and that not only in regard of the matter contained in it, but also in respect of the authority of God the Creator; who gave it: Neither doth Christ in the Gospel any way dissolve, but much strengthen this obligation.",
-        "to": "The Law, which is the five Books of Moses, wherein are written also the Commandments given under the Covenants before Moses, was fulfilled as a whole by Christ. Christians are under the Law of Christ, which includeth the Commandments of the Law; for they shew what love towards God and towards our Neighbour looketh like, love being the fulfilling of the Law. But whether any Commandment be abrogated, and how every Commandment is to be applied, is determined by the teaching of the New Testament; as the command to be fruitful and multiply is applied in multiplying spiritually by preaching the Gospel; the command to judge by the sword, in the judgement by the Sword of the Spirit; and the command to keep the Sabbath, in the rest which we have in Christ. This Law of Christ doth bind all men, as well justified persons as others, in respect of the authority of the Lord Jesus Christ, to whom all authority is given."
+        "to": "The Law, which is the five Books of Moses, containing the Ten Commandments delivered by God upon Mount Sinai and written in two Tables, and wherein are written also the Commandments and Promises given under the Covenants before Moses, was fulfilled as a whole by Christ, and the Old Covenant made at Sinai is thereby ended; yet the whole Law abideth profitable for instruction in righteousness. Christians are under the Law of Christ, which restateth many of the Commandments of the Law; for these shew what love towards God and towards our Neighbour looketh like, love being the fulfilling of the Law. This Law of Christ doth bind all men, as well justified persons as others, in respect of the authority of the Lord Jesus Christ, to whom all authority is given; and the Spirit of Christ writeth it in the hearts of Believers, subduing and inabling their Wills to do freely and chearfully what it requireth."
       },
-      "note": "The Law is the Pentateuch, which also contains the commands given under the covenants before Moses (Galatians 4:21-22; Luke 24:44). It was fulfilled as a unit by Christ (Matthew 5:17; Romans 10:4). Christians are under the Law of Christ (Galatians 6:2; 1 Corinthians 9:21), which includes the commands of the Law because they show how love looks like, love being the fulfilling of the Law (Matthew 22:37-40; Romans 13:8-10; Galatians 5:14; 1 John 5:3). Whether any command is abrogated, and how each command is applied, is determined by the teaching of the New Testament (Matthew 5:17-48; Acts 15; Romans 14; Colossians 2:16-17; Hebrews 7:12; Hebrews 8:13): be fruitful and multiply (Genesis 1:28) is applied in multiplying spiritually by preaching the Gospel (Matthew 28:19-20; Acts 6:7); judging by the sword, in the judgement by the Sword of the Spirit (Ephesians 6:17; Hebrews 4:12; Revelation 19:15); the Sabbath, in the rest we have in Christ (Hebrews 4:9-11; Colossians 2:16-17; Matthew 11:28). The Law of Christ binds unbelievers as well, for all authority is given to Christ (Matthew 28:18; Acts 17:30).\n\nMethod: This follows Progressive Covenantalism (Gentry and Wellum, Kingdom through Covenant) in treating the Mosaic Law as a unit fulfilled in Christ, rather than dividing it into moral, ceremonial and judicial parts, which the Scripture does not do. Each command is read according to the New Testament's own teaching (Matthew 5:17-48; Acts 15; Romans 14; Hebrews 7:12), and whether it is abrogated, and how it is applied, is determined from it.\n\nWhere this goes beyond that position: the named applications (the sword applied as the Sword of the Spirit, see 24.3; fruitful and multiply applied as spiritual multiplication) are this Confession's own reading. The Law of Christ binds all men on Christ's authority (Matthew 28:18), not on the creation order alone.",
-      "decision": "pending",
-      "status": "ok",
-      "created": "2026-11-27",
-      "tag": "doctrine"
-    },
-    {
-      "id": "n51nequ5",
-      "kind": "edit",
-      "chapter": 19,
-      "paragraph": 6,
-      "ref": "london_baptist_1689.md#ch19-p6",
-      "target": {
-        "exact": "not under the Law",
-        "prefix": "Although true Believers be ",
-        "suffix": ", as a Covenant of Works, to b",
-        "hash": "8285ddf9"
-      },
-      "proposed_edit": {
-        "from": "not under the Law",
-        "to": "not under the Law of Moses"
-      },
-      "note": "Believers are not under the Mosaic Law, which was fulfilled by Christ (Romans 6:14; Galatians 3:24-25; Romans 10:4).",
-      "decision": "pending",
-      "status": "ok",
-      "created": "2026-11-27",
-      "tag": "doctrine"
-    },
-    {
-      "id": "nva22xxz",
-      "kind": "edit",
-      "chapter": 19,
-      "paragraph": 6,
-      "ref": "london_baptist_1689.md#ch19-p6",
-      "target": {
-        "exact": "yet it is of great use",
-        "prefix": "ereby Justified or condemned; ",
-        "suffix": " to them as well as to others:",
-        "hash": "8e9732e5"
-      },
-      "proposed_edit": {
-        "from": "yet it is of great use",
-        "to": "yet the Law of Christ is of great use"
-      },
-      "note": "The rule of life for believers is the Law of Christ (Galatians 6:2; 1 Corinthians 9:21; John 13:34).",
+      "note": "The Law is the Pentateuch, which contains the Ten Commandments delivered at Sinai (Exodus 34:28; Deuteronomy 4:13) and also contains the commands and promises given under the covenants before Moses (Galatians 4:21-22; Luke 24:44). It was fulfilled as a unit by Christ (Matthew 5:17; Romans 10:4), and the Old Covenant made at Sinai is thereby ended (Hebrews 8:13; 2 Corinthians 3:13-14); yet the whole Law remains Scripture profitable for instruction (Romans 15:4; 1 Corinthians 10:11; 2 Timothy 3:16). Christians are under the Law of Christ (Galatians 6:2; 1 Corinthians 9:21), which restates many of the commands of the Law because they show how love looks like, love being the fulfilling of the Law (Matthew 22:37-40; Romans 13:8-10; Galatians 5:14; 1 John 5:3). The Law of Christ binds unbelievers as well, for all authority is given to Christ (Matthew 28:18; Acts 17:30). The Spirit writes it in the hearts of believers and enables them to obey it (Jeremiah 31:33; Ezekiel 36:27; Romans 8:3-4).",
       "decision": "pending",
       "status": "ok",
       "created": "2026-11-27",
@@ -1317,42 +1209,64 @@
       "paragraph": 7,
       "ref": "london_baptist_1689.md#ch19-p7",
       "target": {
-        "exact": "uses of the Law",
-        "prefix": "Neither are the forementioned ",
-        "suffix": " contrary to the Grace of the ",
-        "hash": "5da3b97f"
+        "exact": "Neither are the forementioned uses of the Law contrary to the Grace of the Gospel; but do sweetly comply with it; the Spirit of Christ subduing and inabling the Will of man, to do that freely and chearfully, which the will of God revealed in the Law, requireth to be done.",
+        "prefix": "",
+        "suffix": "",
+        "hash": "8575c506"
       },
       "proposed_edit": {
-        "from": "uses of the Law",
-        "to": "uses of the Law of Christ"
+        "from": "Neither are the forementioned uses of the Law contrary to the Grace of the Gospel; but do sweetly comply with it; the Spirit of Christ subduing and inabling the Will of man, to do that freely and chearfully, which the will of God revealed in the Law, requireth to be done.",
+        "to": ""
       },
-      "note": "",
+      "note": "Deleted: its content is in 19.5 (the Spirit writes the Law of Christ on the heart and enables obedience). The Law of Christ contains the Gospel, so there is no contrast with grace to answer.",
       "decision": "pending",
       "status": "ok",
       "created": "2026-11-27",
       "tag": "doctrine"
     },
     {
-      "id": "n08b4h84",
+      "id": "nw4nrbv2",
       "kind": "edit",
       "chapter": 19,
-      "paragraph": 7,
-      "ref": "london_baptist_1689.md#ch19-p7",
+      "paragraph": 6,
+      "ref": "london_baptist_1689.md#ch19-p6",
       "target": {
-        "exact": "revealed in the Law,",
-        "prefix": "rfully, which the will of God ",
-        "suffix": " requireth to be done.",
-        "hash": "465f8d95"
+        "exact": "Although true Believers be not under the Law, as a Covenant of Works, to be thereby Justified or condemned; yet it is of great use to them as well as to others: in that, as a Rule of Life, informing them of the Will of God, and their Duty, it directs and binds them, to walk accordingly; discovering also the sinfull pollutions of their Natures, Hearts and Lives; so as Examining themselves thereby, they may come to further Conviction of, Humiliation for, and Hatred against Sin; together with a clearer sight of the need they have of Christ and the perfection of his Obedience: It is likewise of use to the Regenerate to restrain their Corruptions, in that it forbids Sin; and the Threatnings of it serve to shew what even their Sins deserve; and what afflictions in this Life they may expect for them, although free'd from the Curse and unallayed Rigor thereof. The Promises of it likewise shew them Gods approbation of Obedience, and what blessings they may expect upon the performance thereof, though not as due to them by the Law as a Covenant of Works; so as mans doing Good and refraining from Evil, because the Law incourageth to the one and deterreth from the other, is no Evidence of his being under the Law and not under Grace.",
+        "prefix": "",
+        "suffix": "",
+        "hash": "d8ab310e"
       },
       "proposed_edit": {
-        "from": "revealed in the Law,",
-        "to": "revealed in the Law of Christ,"
+        "from": "Although true Believers be not under the Law, as a Covenant of Works, to be thereby Justified or condemned; yet it is of great use to them as well as to others: in that, as a Rule of Life, informing them of the Will of God, and their Duty, it directs and binds them, to walk accordingly; discovering also the sinfull pollutions of their Natures, Hearts and Lives; so as Examining themselves thereby, they may come to further Conviction of, Humiliation for, and Hatred against Sin; together with a clearer sight of the need they have of Christ and the perfection of his Obedience: It is likewise of use to the Regenerate to restrain their Corruptions, in that it forbids Sin; and the Threatnings of it serve to shew what even their Sins deserve; and what afflictions in this Life they may expect for them, although free'd from the Curse and unallayed Rigor thereof. The Promises of it likewise shew them Gods approbation of Obedience, and what blessings they may expect upon the performance thereof, though not as due to them by the Law as a Covenant of Works; so as mans doing Good and refraining from Evil, because the Law incourageth to the one and deterreth from the other, is no Evidence of his being under the Law and not under Grace.",
+        "to": "Which Commandments of the Law are restated in the Law of Christ, and how they are to be applied, is determined by the teaching of the New Testament, the rest being abrogated; as the command to be fruitful and multiply is applied in multiplying spiritually by preaching the Gospel; the command to judge by the sword, in the judgement by the Sword of the Spirit; and the command to keep the Sabbath, in the rest which we have in Christ. The Promises of the former Covenants likewise are either carried over unchanged into the New Covenant, or transformed, as the New Testament doth teach."
       },
-      "note": "",
+      "note": "Which commands are restated, and how they are applied, is determined by the teaching of the New Testament (Matthew 5:17-48; Acts 15; Romans 14; Colossians 2:16-17; Hebrews 7:12; Hebrews 8:13); the rest are abrogated. Examples: be fruitful and multiply (Genesis 1:28) is applied in multiplying spiritually by preaching the Gospel (Matthew 28:19-20; Acts 6:7); judging by the sword, in the judgement by the Sword of the Spirit (Ephesians 6:17; Hebrews 4:12; Revelation 19:15); the Sabbath, in the rest we have in Christ (Hebrews 4:9-11; Colossians 2:16-17; Matthew 11:28). The command to judge by the sword is the command of Genesis 9:6 and the commands of the Law that follow from it. Physical multiplication is no longer commanded; it is optional (Matthew 19:10-12; 1 Corinthians 7:7-9, 25-40). The Promises of the former covenants either carry over unchanged (Genesis 3:15; Galatians 3:14, 29) or are transformed (the promise of the land becomes the inheritance of the new heaven and the new earth: Romans 4:13; Matthew 5:5; Hebrews 11:10, 16).\n\nMethod: This follows Progressive Covenantalism (Gentry and Wellum, Kingdom through Covenant) in treating the Mosaic Law as a unit fulfilled in Christ, rather than dividing it into moral, ceremonial and judicial parts, which the Scripture does not do. Each command is read according to the New Testament's own teaching (Matthew 5:17-48; Acts 15; Romans 14; Hebrews 7:12), and whether it is abrogated, and how it is applied, is determined from it.\n\nWhere this goes beyond that position: the named applications (the sword applied as the Sword of the Spirit, see 24.3; fruitful and multiply applied as spiritual multiplication) are this Confession's own reading. The Law of Christ binds all men on Christ's authority (Matthew 28:18), not on the creation order alone.\n\nPlaced in its own paragraph; the former 19.6 (uses of the Law) restated 19.5 and is replaced, and the former 19.7 is deleted.",
+      "tag": "doctrine",
       "decision": "pending",
       "status": "ok",
-      "created": "2026-11-27",
-      "tag": "doctrine"
+      "created": "2026-11-28"
+    },
+    {
+      "id": "nc19ttl1",
+      "kind": "edit",
+      "chapter": 19,
+      "paragraph": 0,
+      "ref": "london_baptist_1689.md#ch19-p0",
+      "target": {
+        "exact": "Of the Law of God",
+        "prefix": "tter despair.\n\n## Chapter 19: ",
+        "suffix": "\n\n**1.** God gave to Adam a La",
+        "hash": "f444046e"
+      },
+      "proposed_edit": {
+        "from": "Of the Law of God",
+        "to": "Of the Law of Moses, and of the Law of Christ"
+      },
+      "note": "Follows from the rewrite of chapter 19: the Law of Moses was fulfilled by Christ, and Christians are under the Law of Christ (Galatians 6:2; 1 Corinthians 9:21).",
+      "tag": "doctrine",
+      "decision": "pending",
+      "status": "ok",
+      "created": "2026-11-28"
     }
   ]
 }
