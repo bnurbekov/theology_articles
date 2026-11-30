@@ -406,7 +406,7 @@
         "from": "God gave to Adam a Law of universal obedience, written in his Heart, and a particular precept of not eating the Fruit of the tree of knowledge of good and evil; by which he bound him, and all his posterity to personal entire exact and perpetual obedience; promised life upon the fulfilling, and threatned death upon the breach of it; and indued him with power and ability to keep it.",
         "to": ""
       },
-      "note": "The law of God was not written on the heart of Adam and Eve because the new covenant has not yet been given: “For this is the covenant that I will make with the house of Israel after those days, declares the LORD: I will put my law within them, and I will write it on their hearts. And I will be their God, and they shall be my people.” (Jeremiah 31:33)\n\nThis deletion also removes the statement of Adam's particular precept about the tree and of the promise of life and threat of death. The precept is kept in 4.3 (\"they received a command not to eat of the tree of knowledge of good and evil\"); the promise and threat are not reaffirmed elsewhere.",
+      "note": "The law of God was not written on the heart of Adam and Eve because the new covenant has not yet been given: “For this is the covenant that I will make with the house of Israel after those days, declares the LORD: I will put my law within them, and I will write it on their hearts. And I will be their God, and they shall be my people.” (Jeremiah 31:33)\n\nThis deletion also removes the statement of Adam's particular precept about the tree and of the promise of life and threat of death. The precept is kept in 4.3 (\"they received a command not to eat of the tree of knowledge of good and evil\"); the promise of life and the threat of death are kept in 6.1 (\"a righteous law, which had been unto life had he kept it, and threatned death upon the breach thereof\"). 6.1 also calls it \"a righteous law\" and \"the Law of their Creation\", and 7.2 speaks of \"the curse of the Law\" at the fall; check these against the new chapter 19.",
       "tag": "doctrine",
       "decision": "pending",
       "status": "ok",
@@ -1267,6 +1267,72 @@
       "decision": "pending",
       "status": "ok",
       "created": "2026-11-28"
+    },
+    {
+      "id": "nxmav6zw",
+      "kind": "edit",
+      "chapter": 6,
+      "paragraph": 1,
+      "ref": "london_baptist_1689.md#ch6-p1",
+      "target": {
+        "exact": "gave him a righteous law",
+        "prefix": "Man upright, and perfect, and ",
+        "suffix": ", which had been unto life had",
+        "hash": "d5feed65"
+      },
+      "proposed_edit": {
+        "from": "gave him a righteous law",
+        "to": "made a Covenant with him"
+      },
+      "note": "Adam was in a covenant, not given a law written on his heart (see the note on 19.1). “But like Adam they transgressed the covenant” (Hosea 6:7, ESV; the KJV reads “like men”, and the Hebrew is disputed). Cf. 7.3, “those terms on which Adam stood in his state of innocency”, and 20.1, “the Covenant with Adam”.",
+      "tag": "doctrine",
+      "decision": "pending",
+      "status": "ok",
+      "created": "2026-11-29"
+    },
+    {
+      "id": "n4w10whi",
+      "kind": "edit",
+      "chapter": 6,
+      "paragraph": 1,
+      "ref": "london_baptist_1689.md#ch6-p1",
+      "target": {
+        "exact": "the Law of their Creation",
+        "prefix": "sion, did wilfully transgress ",
+        "suffix": ", and the command given unto t",
+        "hash": "fce10610"
+      },
+      "proposed_edit": {
+        "from": "the Law of their Creation",
+        "to": "the Covenant"
+      },
+      "note": "Follows from “made a Covenant with him” above (Hosea 6:7). The Law is the Old Testament (see 19.5), not the law of Adam's creation.",
+      "tag": "doctrine",
+      "decision": "pending",
+      "status": "ok",
+      "created": "2026-11-29"
+    },
+    {
+      "id": "nvzblf2e",
+      "kind": "edit",
+      "chapter": 7,
+      "paragraph": 2,
+      "ref": "london_baptist_1689.md#ch7-p2",
+      "target": {
+        "exact": "curse of the Law",
+        "prefix": "ing brought himself under the ",
+        "suffix": " by his fall, it pleased the L",
+        "hash": "a97adc41"
+      },
+      "proposed_edit": {
+        "from": "curse of the Law",
+        "to": "curse of the Covenant with Adam"
+      },
+      "note": "The curse came from breaking the Covenant with Adam (Genesis 2:17; 3:17-19), not from “the Law”, which is the Old Testament (see 19.5). Matches 6.1 and 20.1.",
+      "tag": "doctrine",
+      "decision": "pending",
+      "status": "ok",
+      "created": "2026-11-29"
     }
   ]
 }
