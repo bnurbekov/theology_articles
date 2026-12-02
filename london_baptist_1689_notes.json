@@ -77,16 +77,16 @@
       "paragraph": 3,
       "ref": "london_baptist_1689.md#ch26-p3",
       "target": {
-        "exact": ", but Synagogues of Satan",
-        "prefix": "o become no Churches of Christ",
+        "exact": "become no Churches of Christ, but Synagogues of Satan",
+        "prefix": "som have so degenerated as to ",
         "suffix": "; nevertheless Christ always h",
-        "hash": "36b7722d"
+        "hash": "3199f82c"
       },
       "proposed_edit": {
-        "from": ", but Synagogues of Satan",
-        "to": ""
+        "from": "become no Churches of Christ, but Synagogues of Satan",
+        "to": "cease to be Churches of Christ"
       },
-      "note": "In Revelation 2:9 and 3:9, “synagogue of Satan” describes those “who say they are Jews and are not”, a Jewish synagogue opposing the church. It is not used of a church that became apostate. Revelation calls the congregations of Christ ekklēsiai (Revelation 2–3; cf. 1 Corinthians 14:33), so the Confession’s phrase misapplies the text and is removed.",
+      "note": "In Revelation 2:9 and 3:9, “synagogue of Satan” describes those “who say they are Jews and are not”, a Jewish synagogue opposing the church. It is not used of a church that became apostate. Revelation calls the congregations of Christ ekklēsiai (Revelation 2–3; cf. 1 Corinthians 14:33), so the Confession’s phrase misapplies the text and is removed. The sentence is changed to “cease to be Churches of Christ” so that it reads completely once the phrase is removed. Scripture does say that a church can cease to be a church: “I will come to you and remove your lampstand from its place, unless you repent” (Revelation 2:5); “you have the reputation of being alive, and you are dead” (Revelation 3:1); “I will spit you out of my mouth” (Revelation 3:16).",
       "tag": "doctrine",
       "decision": "pending",
       "status": "ok",
