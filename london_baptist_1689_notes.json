@@ -1392,9 +1392,9 @@
       },
       "proposed_edit": {
         "from": " confirmation of the faith of believers in all the benefits thereof, their spiritual nourishment, and growth in him, their further ingagement in, and to, all duties which they owe unto him",
-        "to": ""
+        "to": ", the spiritual nourishment of believers, and their growth in him"
       },
-      "note": "No verse says that the Lord’s Supper confirms the faith of believers or seals its benefits; this is the sacramental “sign and seal” idea from the Reformed tradition. Romans 4:11 calls circumcision a seal, but nothing says this of the Supper. Nor does Scripture say that the Supper nourishes believers spiritually or causes growth; John 6:53-58 speaks of feeding on Christ by faith and does not mention the Supper. “Ingagement in duties” is covenant-pledge language that Scripture does not use of the Supper. What Scripture does say is retained: remembrance and proclaiming his death (1 Corinthians 11:24-26) and communion with him and with each other (1 Corinthians 10:16-17).",
+      "note": "Removed: “confirmation of the faith of believers in all the benefits thereof” and “their further ingagement in, and to, all duties which they owe unto him”. No verse says that the Lord’s Supper confirms or seals faith and its benefits (the “sign and seal” idea comes from the Reformed tradition; Romans 4:11 calls circumcision a seal, but nothing says this of the Supper), and “ingagement in duties” is covenant-pledge language that Scripture does not use of the Supper. Retained: the spiritual nourishment of believers and their growth in him. Wording adjusted so the phrase reads on its own after “in his death”. Also retained: remembrance and proclaiming his death (1 Corinthians 11:24-26) and communion with him and with each other (1 Corinthians 10:16-17).",
       "tag": "doctrine",
       "decision": "pending",
       "status": "ok",
@@ -1417,6 +1417,28 @@
         "to": ""
       },
       "note": "Scripture says that the cup and the bread are communion in the blood and body of Christ and that we are one body (1 Corinthians 10:16-17), but it does not call the Supper a pledge. The word “bond” is retained.",
+      "tag": "doctrine",
+      "decision": "pending",
+      "status": "ok",
+      "created": "2026-12-02"
+    },
+    {
+      "id": "njnbvpbj",
+      "kind": "edit",
+      "chapter": 30,
+      "paragraph": 3,
+      "ref": "london_baptist_1689.md#ch30-p3",
+      "target": {
+        "exact": "The Lord Jesus hath in this Ordinance, appointed his Ministers to Pray, and bless the Elements of Bread and Wine, and thereby to set them apart from a common to an holy use, and to take and break the Bread; to take the Cup, and (they communicating also themselves) to give both to the Communicants.",
+        "prefix": "",
+        "suffix": "",
+        "hash": "8be99dd7"
+      },
+      "proposed_edit": {
+        "from": "The Lord Jesus hath in this Ordinance, appointed his Ministers to Pray, and bless the Elements of Bread and Wine, and thereby to set them apart from a common to an holy use, and to take and break the Bread; to take the Cup, and (they communicating also themselves) to give both to the Communicants.",
+        "to": "The Lord Jesus hath in this Ordinance, appointed his Church to give thanks over the Bread and the Cup, as he himself did, and to take and break the Bread, and to take the Cup, and to partake of both together."
+      },
+      "note": "Scripture does not say that Christ appointed Ministers to bless the elements, nor that the elements are thereby set apart from a common to an holy use. Christ himself gave thanks over the bread and the cup (Matthew 26:26-27; Luke 22:19; 1 Corinthians 11:23-24), and Paul speaks of the church as a whole: “the cup of blessing which we bless” and “the bread which we break” (1 Corinthians 10:16), “we being many are one bread, and one body: for we are all partakers of that one bread” (1 Corinthians 10:17). The church gathered to break bread (Acts 20:7). The wording is changed so that the Ordinance is done by the Church, following what Christ did, without a special act of Ministers that sets the elements apart.",
       "tag": "doctrine",
       "decision": "pending",
       "status": "ok",
