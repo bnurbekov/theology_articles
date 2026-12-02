@@ -325,7 +325,8 @@
       "note": "It’s possible for a passage of Scripture to have multiple meanings",
       "decision": "pending",
       "status": "ok",
-      "created": "2026-11-20"
+      "created": "2026-11-20",
+      "tag": "doctrine"
     },
     {
       "id": "nf4np4t9",
@@ -478,7 +479,8 @@
       "note": "In Acts 16:4 decisions that had been reached by apostles and also elders were delivered for observance.",
       "decision": "pending",
       "status": "ok",
-      "created": "2026-11-21"
+      "created": "2026-11-21",
+      "tag": "doctrine"
     },
     {
       "id": "n2tdy10y",
@@ -499,7 +501,8 @@
       "note": "Acts 16:4 says that a decision was reached by apostles and also elders.",
       "decision": "pending",
       "status": "ok",
-      "created": "2026-11-21"
+      "created": "2026-11-21",
+      "tag": "doctrine"
     },
     {
       "id": "nnpkxolh",
@@ -1552,6 +1555,28 @@
         "to": "as Christ instituted it, are a memorial of him crucified, so that, although"
       },
       "note": "“Have such relation to him crucified” is vague and is not scriptural wording; Christ says that the bread and cup are to be taken “in remembrance of me” (1 Corinthians 11:24-25; Luke 22:19), so the elements are said to be a memorial of him crucified. “Duely set apart” is removed because Scripture does not say that the elements are set apart from a common to an holy use (see 30.3); they are used “as Christ instituted it”. The rest of the paragraph is kept: the bread and cup are figuratively called the body and blood (Matthew 26:26-28), and they remain bread and wine, as Paul still calls the bread “bread” and the cup “the cup” when they are eaten and drunk (1 Corinthians 11:26-28).",
+      "tag": "doctrine",
+      "decision": "pending",
+      "status": "ok",
+      "created": "2026-12-02"
+    },
+    {
+      "id": "n8uo38pu",
+      "kind": "edit",
+      "chapter": 26,
+      "paragraph": 8,
+      "ref": "london_baptist_1689.md#ch26-p8",
+      "target": {
+        "exact": "peculiar Administration",
+        "prefix": " called and gathered) for the ",
+        "suffix": " of Ordinances, and Execution ",
+        "hash": "9bb13580"
+      },
+      "proposed_edit": {
+        "from": "peculiar Administration",
+        "to": "Administration"
+      },
+      "note": "Scripture does not say that the Administration of Ordinances is peculiar to officers. Baptism was administered by Philip (Acts 8:12, 38) and by Ananias, called only “a certain disciple” (Acts 9:10, 18), and the commission to baptize and teach is given to Christ’s Disciples (Matthew 28:19-20). “Peculiar” is therefore removed, so that this paragraph agrees with 28.2 (the ordinances are administered by his Disciples unto his Disciples) and 30.3 (the Church gives thanks and breaks the bread). Officers are still set apart for the work Scripture assigns to them, such as “prayer and the ministry of the word” (Acts 6:4) and oversight (Acts 20:28; 1 Timothy 3:1-7; Titus 1:5-9).",
       "tag": "doctrine",
       "decision": "pending",
       "status": "ok",
