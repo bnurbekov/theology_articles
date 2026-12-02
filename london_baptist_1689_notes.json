@@ -1625,6 +1625,50 @@
       "decision": "pending",
       "status": "ok",
       "created": "2026-12-02"
+    },
+    {
+      "id": "nyg0vffw",
+      "kind": "edit",
+      "chapter": 15,
+      "paragraph": 1,
+      "ref": "london_baptist_1689.md#ch15-p1",
+      "target": {
+        "exact": " at riper years",
+        "prefix": " of the Elect as are converted",
+        "suffix": ", having sometimes lived in th",
+        "hash": "5dc82ae0"
+      },
+      "proposed_edit": {
+        "from": " at riper years",
+        "to": ""
+      },
+      "note": "“At riper years” presupposes that some of the Elect are converted in infancy, which was the teaching of the deleted paragraph 10.3 (see the note on 10.3). Scripture does not say this, so the phrase is removed. Scripture does say that God gives repentance to those who were once dead in sins (Acts 11:18; 2 Timothy 2:25; Ephesians 2:1-5).",
+      "tag": "doctrine",
+      "decision": "pending",
+      "status": "ok",
+      "created": "2026-12-02"
+    },
+    {
+      "id": "ne23d22w",
+      "kind": "edit",
+      "chapter": 22,
+      "paragraph": 6,
+      "ref": "london_baptist_1689.md#ch22-p6",
+      "target": {
+        "exact": " daily",
+        "prefix": " truth; as in private families",
+        "suffix": ", and in secret each one by hi",
+        "hash": "59cca918"
+      },
+      "proposed_edit": {
+        "from": " daily",
+        "to": ""
+      },
+      "note": "Scripture commands private prayer (Matthew 6:6) and describes households that worshiped God together (Joshua 24:15; Acts 10:2), and Deuteronomy 6:7 tells fathers to teach their children “when you sit in your house”. No verse commands worship in private families every day, so “daily” is removed.",
+      "tag": "doctrine",
+      "decision": "pending",
+      "status": "ok",
+      "created": "2026-12-02"
     }
   ]
 }
