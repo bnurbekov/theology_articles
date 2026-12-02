@@ -1392,9 +1392,9 @@
       },
       "proposed_edit": {
         "from": " confirmation of the faith of believers in all the benefits thereof, their spiritual nourishment, and growth in him, their further ingagement in, and to, all duties which they owe unto him",
-        "to": ", the spiritual nourishment of believers, and their growth in him"
+        "to": ""
       },
-      "note": "Removed: “confirmation of the faith of believers in all the benefits thereof” and “their further ingagement in, and to, all duties which they owe unto him”. No verse says that the Lord’s Supper confirms or seals faith and its benefits (the “sign and seal” idea comes from the Reformed tradition; Romans 4:11 calls circumcision a seal, but nothing says this of the Supper), and “ingagement in duties” is covenant-pledge language that Scripture does not use of the Supper. Retained: the spiritual nourishment of believers and their growth in him. Wording adjusted so the phrase reads on its own after “in his death”. Also retained: remembrance and proclaiming his death (1 Corinthians 11:24-26) and communion with him and with each other (1 Corinthians 10:16-17).",
+      "note": "Removed: “confirmation of the faith of believers in all the benefits thereof”, “their spiritual nourishment, and growth in him”, and “their further ingagement in, and to, all duties which they owe unto him”. No verse says that the Lord’s Supper confirms or seals faith and its benefits (the “sign and seal” idea comes from the Reformed tradition; Romans 4:11 calls circumcision a seal, but nothing says this of the Supper). No verse says that the Supper nourishes believers or causes their growth; John 6:53-58 speaks of feeding on Christ by faith and does not mention the Supper. “Ingagement in duties” is covenant-pledge language that Scripture does not use of the Supper. What Scripture does say is retained: remembrance and proclaiming his death (1 Corinthians 11:24-26) and communion with him and with each other (1 Corinthians 10:16-17).",
       "tag": "doctrine",
       "decision": "pending",
       "status": "ok",
@@ -1439,6 +1439,72 @@
         "to": "The Lord Jesus hath in this Ordinance, appointed his Church to give thanks over the Bread and the Cup, as he himself did, and to take and break the Bread, and to take the Cup, and to partake of both together."
       },
       "note": "Scripture does not say that Christ appointed Ministers to bless the elements, nor that the elements are thereby set apart from a common to an holy use. Christ himself gave thanks over the bread and the cup (Matthew 26:26-27; Luke 22:19; 1 Corinthians 11:23-24), and Paul speaks of the church as a whole: “the cup of blessing which we bless” and “the bread which we break” (1 Corinthians 10:16), “we being many are one bread, and one body: for we are all partakers of that one bread” (1 Corinthians 10:17). The church gathered to break bread (Acts 20:7). The wording is changed so that the Ordinance is done by the Church, following what Christ did, without a special act of Ministers that sets the elements apart.",
+      "tag": "doctrine",
+      "decision": "pending",
+      "status": "ok",
+      "created": "2026-12-02"
+    },
+    {
+      "id": "ngdmvub3",
+      "kind": "edit",
+      "chapter": 14,
+      "paragraph": 1,
+      "ref": "london_baptist_1689.md#ch14-p1",
+      "target": {
+        "exact": "and by the administration of Baptisme, and the Lords Supper, Prayer and other Means",
+        "prefix": "y of the Word; by which also, ",
+        "suffix": " appointed of God, it is incre",
+        "hash": "90f2e7af"
+      },
+      "proposed_edit": {
+        "from": "and by the administration of Baptisme, and the Lords Supper, Prayer and other Means",
+        "to": "and by Prayer and other Means"
+      },
+      "note": "No verse says that Baptism and the Lord’s Supper increase or strengthen faith. Scripture names the Word as the means by which faith comes and grows: “faith cometh by hearing, and hearing by the word of God” (Romans 10:17); “the word of his grace, which is able to build you up” (Acts 20:32); “as newborn babes, desire the sincere milk of the word, that ye may grow thereby” (1 Peter 2:2); and prayer: “Lord, increase our faith” (Luke 17:5); “building up yourselves on your most holy faith, praying in the Holy Ghost” (Jude 20). Baptism and the Supper are kept as ordinances of obedience (chapters 28–30), not named here as means of increasing faith.",
+      "tag": "doctrine",
+      "decision": "pending",
+      "status": "ok",
+      "created": "2026-12-02"
+    },
+    {
+      "id": "ngoetci4",
+      "kind": "edit",
+      "chapter": 28,
+      "paragraph": 2,
+      "ref": "london_baptist_1689.md#ch28-p2",
+      "target": {
+        "exact": "These holy appointments are to be administred by those only, who are qualified and thereunto called according to the commission of Christ.",
+        "prefix": "",
+        "suffix": "",
+        "hash": "3b8dfded"
+      },
+      "proposed_edit": {
+        "from": "These holy appointments are to be administred by those only, who are qualified and thereunto called according to the commission of Christ.",
+        "to": "These holy appointments are to be administred according to the commission of Christ, by his Disciples, unto his Disciples."
+      },
+      "note": "Scripture does not say that only persons who are “qualified and thereunto called” may administer Baptism and the Lord’s Supper. The commission is given to Christ’s Disciples: “Go ye therefore, and teach all nations, baptizing them…” (Matthew 28:19-20). Baptism was administered by Philip (Acts 8:12, 38), and by Ananias, who is called only “a certain disciple” (Acts 9:10, 18; 22:12-16). Paul gave thanks that he baptized few, and said that Christ did not send him to baptize (1 Corinthians 1:14-17). The Supper is kept by the church when they come together (1 Corinthians 11:17-34), and Christ gave it to his Disciples (Matthew 26:26-29; Luke 22:19). The wording is changed so that no restriction is added that Scripture does not state.",
+      "tag": "doctrine",
+      "decision": "pending",
+      "status": "ok",
+      "created": "2026-12-02"
+    },
+    {
+      "id": "noz6w6p7",
+      "kind": "edit",
+      "chapter": 30,
+      "paragraph": 7,
+      "ref": "london_baptist_1689.md#ch30-p7",
+      "target": {
+        "exact": "Worthy receivers, outwardly partaking of the visible Elements in this Ordinance, do then also inwardly by faith, really and indeed, yet not carnally, and corporally, but spiritually receive, and feed upon Christ crucified & all the benefits of his death: the Body and Blood of Christ, being then not corporally, or carnally, but spiritually present to the faith of Believers, in that Ordinance, as the Elements themselves are to their outward senses.",
+        "prefix": "",
+        "suffix": "",
+        "hash": "278dc224"
+      },
+      "proposed_edit": {
+        "from": "Worthy receivers, outwardly partaking of the visible Elements in this Ordinance, do then also inwardly by faith, really and indeed, yet not carnally, and corporally, but spiritually receive, and feed upon Christ crucified & all the benefits of his death: the Body and Blood of Christ, being then not corporally, or carnally, but spiritually present to the faith of Believers, in that Ordinance, as the Elements themselves are to their outward senses.",
+        "to": ""
+      },
+      "note": "Deleted. Scripture does not say that believers receive and feed on Christ in the Lord’s Supper, or that his body and blood are spiritually present in the ordinance. John 6:35, 47-58 speaks of feeding on Christ by believing in him, and does not mention the Supper. 1 Corinthians 10:16-17 calls the cup and the bread a participation (koinōnia) in the blood and body of Christ, but does not say how; whether it means a real communion with Christ or a sharing in a common confession of him is disputed, so the Confession should not decide it. Matthew 18:20 and 28:20 speak of Christ’s presence with his people, not specially at the Supper. That the Supper brings “all the benefits of his death” is not stated. The paragraph also agrees with the nourishment and confirmation language removed from 30.1. The warning for those who receive unworthily is kept in 30.8 (1 Corinthians 11:27-30).",
       "tag": "doctrine",
       "decision": "pending",
       "status": "ok",
