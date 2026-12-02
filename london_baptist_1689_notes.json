@@ -1509,6 +1509,50 @@
       "decision": "pending",
       "status": "ok",
       "created": "2026-12-02"
+    },
+    {
+      "id": "njzt56pq",
+      "kind": "edit",
+      "chapter": 30,
+      "paragraph": 1,
+      "ref": "london_baptist_1689.md#ch30-p1",
+      "target": {
+        "exact": "unto the end of the world",
+        "prefix": "o be observed in his Churches ",
+        "suffix": ", for the perpetual remembranc",
+        "hash": "e871b1e1"
+      },
+      "proposed_edit": {
+        "from": "unto the end of the world",
+        "to": "until he come"
+      },
+      "note": "Scripture gives the duration of the Supper as “till he come” (1 Corinthians 11:26): “as often as ye eat this bread, and drink this cup, ye do shew the Lord’s death till he come”.",
+      "tag": "doctrine",
+      "decision": "pending",
+      "status": "ok",
+      "created": "2026-12-02"
+    },
+    {
+      "id": "nm3ozw2q",
+      "kind": "edit",
+      "chapter": 30,
+      "paragraph": 5,
+      "ref": "london_baptist_1689.md#ch30-p5",
+      "target": {
+        "exact": "duely set apart to the uses ordained by Christ, have such relation to him crucified, as that truely, although",
+        "prefix": "d Elements in this Ordinance, ",
+        "suffix": " in terms used figuratively, t",
+        "hash": "2b74ed4c"
+      },
+      "proposed_edit": {
+        "from": "duely set apart to the uses ordained by Christ, have such relation to him crucified, as that truely, although",
+        "to": "as Christ instituted it, are a memorial of him crucified, so that, although"
+      },
+      "note": "“Have such relation to him crucified” is vague and is not scriptural wording; Christ says that the bread and cup are to be taken “in remembrance of me” (1 Corinthians 11:24-25; Luke 22:19), so the elements are said to be a memorial of him crucified. “Duely set apart” is removed because Scripture does not say that the elements are set apart from a common to an holy use (see 30.3); they are used “as Christ instituted it”. The rest of the paragraph is kept: the bread and cup are figuratively called the body and blood (Matthew 26:26-28), and they remain bread and wine, as Paul still calls the bread “bread” and the cup “the cup” when they are eaten and drunk (1 Corinthians 11:26-28).",
+      "tag": "doctrine",
+      "decision": "pending",
+      "status": "ok",
+      "created": "2026-12-02"
     }
   ]
 }
