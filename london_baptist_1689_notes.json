@@ -18,9 +18,9 @@
       },
       "proposed_edit": {
         "from": "is that Antichrist,",
-        "to": "is an Antichrist, but not the final Antichrist; the final Antichrist shall be revealed before the coming of the Lord Jesus Christ; and the final Antichrist is"
+        "to": "is an Antichrist, though not the final Antichrist; the final Antichrist shall be revealed before the coming of the Lord Jesus Christ; and the final Antichrist is"
       },
-      "note": "The original calls the Pope “that Antichrist, that man of sin, and son of perdition” and says that the Lord shall destroy him with the brightness of his coming. Scripture says that “many antichrists have come” already (1 John 2:18), and that an antichrist is one who denies the Father and the Son (1 John 2:22; 4:3; 2 John 7). It also says that “the man of lawlessness, the son of destruction” will be revealed before the day of the Lord, “who opposes and exalts himself against every so-called god or object of worship, so that he takes his seat in the temple of God”, and that the Lord Jesus will destroy him by “the breath of his mouth” and “the appearance of his coming” (2 Thessalonians 2:3-8). So the Confession’s single identification of the Pope with “that Antichrist, that man of sin” is replaced: the Pope is “an Antichrist” (one of the many now in the world), and the final Antichrist is the man of sin who is revealed before Christ’s coming. That the Pope is one of the antichrists is an inference, because he takes the place of Christ as head of the Church, which belongs to Christ alone (Ephesians 1:22; 5:23; Colossians 1:18). Scripture does not name him.",
+      "note": "The original calls the Pope “that Antichrist, that man of sin, and son of perdition” and says that the Lord shall destroy him with the brightness of his coming. Scripture says that “many antichrists have come” already (1 John 2:18), and that an antichrist is one who denies the Father and the Son (1 John 2:22; 4:3; 2 John 7). It also says that “the man of lawlessness, the son of destruction” will be revealed before the day of the Lord, “who opposes and exalts himself against every so-called god or object of worship, so that he takes his seat in the temple of God”, and that the Lord Jesus will destroy him by “the breath of his mouth” and “the appearance of his coming” (2 Thessalonians 2:3-8). So the Confession’s single identification of the Pope with “that Antichrist, that man of sin” is replaced: the Pope is “an Antichrist” (one of the many now in the world), and the final Antichrist is the man of sin who is revealed before Christ’s coming. That the Pope is one of the antichrists is an inference, because he takes the place of Christ as head of the Church, which belongs to Christ alone (Ephesians 1:22; 5:23; Colossians 1:18). Scripture does not name him. “Though” replaces the second “but” so that the sentence does not have two “but”s in a row.",
       "tag": "doctrine",
       "decision": "pending",
       "status": "ok",
@@ -1577,6 +1577,50 @@
         "to": "Administration"
       },
       "note": "Scripture does not say that the Administration of Ordinances is peculiar to officers. Baptism was administered by Philip (Acts 8:12, 38) and by Ananias, called only “a certain disciple” (Acts 9:10, 18), and the commission to baptize and teach is given to Christ’s Disciples (Matthew 28:19-20). “Peculiar” is therefore removed, so that this paragraph agrees with 28.2 (the ordinances are administered by his Disciples unto his Disciples) and 30.3 (the Church gives thanks and breaks the bread). Officers are still set apart for the work Scripture assigns to them, such as “prayer and the ministry of the word” (Acts 6:4) and oversight (Acts 20:28; 1 Timothy 3:1-7; Titus 1:5-9).",
+      "tag": "doctrine",
+      "decision": "pending",
+      "status": "ok",
+      "created": "2026-12-02"
+    },
+    {
+      "id": "n54iggf2",
+      "kind": "edit",
+      "chapter": 26,
+      "paragraph": 10,
+      "ref": "london_baptist_1689.md#ch26-p10",
+      "target": {
+        "exact": "by the Law of Nature, and by the Express",
+        "prefix": " others; and this is required ",
+        "suffix": " order of our Lord Jesus, who ",
+        "hash": "d0911e4e"
+      },
+      "proposed_edit": {
+        "from": "by the Law of Nature, and by the Express",
+        "to": "by the Express"
+      },
+      "note": "Scripture gives the express order that those who preach the Gospel should live of the Gospel (Matthew 10:10; Luke 10:7; 1 Corinthians 9:14; Galatians 6:6; 1 Timothy 5:17-18). “The Law of Nature” is not scriptural wording, and it presupposes a law written on the heart of man from creation, which this Confession does not teach (see the notes on 4.3 and 19.1).",
+      "tag": "doctrine",
+      "decision": "pending",
+      "status": "ok",
+      "created": "2026-12-02"
+    },
+    {
+      "id": "np2mfinp",
+      "kind": "edit",
+      "chapter": 24,
+      "paragraph": 4,
+      "ref": "london_baptist_1689.md#ch24-p4",
+      "target": {
+        "exact": "for the ends aforesaid",
+        "prefix": "istrates being set up by God, ",
+        "suffix": "; subjection in all lawful thi",
+        "hash": "a8effd05"
+      },
+      "proposed_edit": {
+        "from": "for the ends aforesaid",
+        "to": "for the ends mentioned in the first paragraph"
+      },
+      "note": "This paragraph now follows the new 24.2 and 24.3, so “the ends aforesaid” could be read as the ends described there. It refers to the ends for which Civil Magistrates are ordained in 24.1: the glory of God, the publick good, and the punishment of evil doers.",
       "tag": "doctrine",
       "decision": "pending",
       "status": "ok",
