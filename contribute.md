@@ -17,6 +17,7 @@ You will need a free GitHub account. You can sign up at [github.com/signup](http
 | Fix a typo, a broken link, or a translation error myself | **Suggest an edit** (Option 1) |
 | Report a problem but not fix it myself | **Open an issue** (Option 2) |
 | Ask a question, share an idea, or talk about an article | **Start a discussion** (Option 3) |
+| Propose detailed edits or notes on the 1689 Confession, or review its translation | **[Confession tools](#tools-for-the-1689-london-baptist-confession)** |
 
 ---
 
@@ -70,6 +71,104 @@ Use Discussions for anything that is not a specific fix: questions, ideas for ne
 5. Write a clear title and your message, then click **Start discussion**.
 
 If you do not see a **Discussions** tab, the feature may not be turned on yet. In that case, open an issue instead (Option 2) and say that you would like to start a discussion.
+
+---
+
+## Tools for the 1689 London Baptist Confession
+
+Two browser tools help with detailed work on the Confession. For a quick typo fix, Option 1 above is enough.
+
+### Annotation desk: propose edits and add notes
+
+Open the [annotation desk](https://reformedbaptists.net/lbc-annotation-desk). It is also linked from the article page. It works with the English Confession.
+
+> **Important:** The annotation desk does **not** save your work automatically. If you close or reload the page, your notes are lost. Click **Export notes.json** before you leave, and from time to time while you work.
+
+On a phone, the top buttons are under **⋯**, and your list of notes opens with the **✎** button.
+
+#### Add a note or propose an edit
+
+1. Select text in the Confession. You can select a few words, a chapter title, or several paragraphs within one chapter.
+2. Choose **Note** or **Propose edit**. (For several paragraphs, the buttons read **Note on range** and **Propose edit (range)**.)
+3. For an edit, change the text under **Suggested replacement**.
+4. Under **Note / rationale**, explain your reason and give a source where you can. A note cannot be saved with this box empty.
+5. Add a **Tag** if you like, for example *terminology*.
+6. Click **Save**.
+
+#### Review your notes
+
+Your notes are listed in the **Marginalia** panel. You can filter them by **all**, **notes**, **edits**, or **stale**. A **stale** note may no longer match the current text and should be checked. Each note has **reveal** (jump to the text), **edit**, and **delete**. Deleting happens immediately, with no confirmation.
+
+#### Save and send your work
+
+1. Click **Export notes.json**. On a computer, the file downloads. On a phone, use **Save / Share** or **Copy**.
+2. [Open an issue](https://github.com/bnurbekov/theology_articles/issues), describe your changes, and attach the file. If GitHub will not accept a `.json` file, compress it into a `.zip` first.
+
+Exporting a file does not change the site. The site owner reviews suggestions first.
+
+#### Continue later
+
+Click **Import file** and choose your saved file, or click **Import paste** and paste its contents, then **Load notes**. Importing **replaces** the notes currently on the page, so export those first if you want to keep them.
+
+#### Preview the corrected text (optional)
+
+1. Mark edits with **✓ accept** or **✕ reject**.
+2. Click **Build corrected** to see the Confession with the accepted edits applied. **Accept all edits & build** accepts every edit you have not rejected.
+3. Click **Copy** or **Save .md** to keep the result.
+
+**Refresh source** loads the latest text of the Confession from GitHub.
+
+### Translation review: check the Russian or Kazakh translation
+
+Open the [translation review](https://reformedbaptists.net/lbc-translation-review) tool.
+
+Your progress is saved automatically **in this browser on this device only**. The page may say *"Saved on this phone only"*, even on a computer. Clearing your browser data can erase your work, so save a state file from time to time.
+
+#### Find your place
+
+1. Choose **Қазақша** (Kazakh) or **Русский** (Russian).
+2. Pick a chapter at the top (**‹** and **›** move between chapters).
+3. Move between paragraphs with **‹ Prev** and **Next ›** at the bottom.
+4. Use the filter to choose **Show all**, **To do**, **Changed**, **Flagged**, or **Edited**.
+
+The **•••** button lets you show or hide the English text, show a whole chapter at once, and jump to the sections described below.
+
+#### Review a paragraph
+
+Compare the translation with the English, then choose:
+
+- **Approve** if it is correct.
+- **Flag** if something is wrong but you are not sure how to fix it. You can describe the problem in the box that appears.
+- **Edit** to correct it yourself, then click **Save edit**.
+
+**Changed** or **Original changed** means the text has been updated since your browser first saw it or since you approved it.
+
+#### Translate the notes
+
+Some paragraphs have a **Notes** tab with proposed changes to the English text. For chapter titles, these appear above the paragraphs.
+
+1. Open each part (such as **Text to replace**, **Replacement text**, or **Explanation**) and type or paste the translation. **Copy English** and **Google Translate** can help, but check machine translation carefully.
+2. For the passage being replaced, use **Pick from the translation**: highlight the matching words, then click **Use highlighted words**. The text must match the translation exactly.
+3. Look for **Ready to export**. Otherwise, the message tells you what is missing.
+4. Choose **Approve** or **Flag**.
+
+Under **Tags and statuses**, translate each label once. It is used on every note.
+
+#### Save and send your work
+
+Open **Save, load, export**.
+
+- **Save state file** downloads a backup of your work (`lbcf_state.json`). **Load state file** restores it, for example on another device. Where the file and your browser both have an entry, the file's entry is used. Click **Save edit** first, because unsaved edits are not included.
+
+The other buttons export the language you have selected:
+
+| Button | What it contains | What it leaves out |
+|---|---|---|
+| **Corrected .md** | The translation with your paragraph edits. If no file downloads, copy the text from the box. | Flags, comments, note translations |
+| **Translated notes.json** | Notes that are fully translated and match the text. Then choose **Download** or **Copy text**. | Unfinished notes, paragraph edits |
+| **Copy change list** | Your paragraph edits, flags, and comments | Approvals, note translations |
+
+To send your work, [open an issue](https://github.com/bnurbekov/theology_articles/issues) and name the language. Paste the change list, and attach the translated notes file if you worked on notes. If GitHub will not accept a `.json` file, compress it into a `.zip` first.
 
 ---
 
